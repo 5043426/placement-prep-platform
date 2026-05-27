@@ -1,0 +1,26 @@
+{
+  "users": [
+    {
+      "id": "user1",
+      "name": "John Doe",
+      "email": "john@example.com",
+      "password": "$2a$10$YIjlrWxWfMvKb.6pTphR9OYR5s4zrLBSE7C8sYQkJKXdGVH5Ks/Rm",
+      "streak": 5,
+      "points": 2500,
+      "skills": ["Java", "Python", "DSA"],
+      "joinedAt": "2024-01-15",
+      "lastLogin": "2024-02-15"
+    },
+    {
+      "id": "user2",
+      "name": "Jane Smith",
+      "email": "jane@example.com",
+      "password": "$2a$10$YIjlrWxWfMvKb.6pTphR9OYR5s4zrLBSE7C8sYQkJKXdGVH5Ks/Rm",
+      "streak": 12,
+      "points": 4800,
+      "skills": ["C++", "JavaScript", "SQL"],
+      "joinedAt": "2024-01-10",
+      "lastLogin": "2024-02-15"
+    }
+  ]
+}

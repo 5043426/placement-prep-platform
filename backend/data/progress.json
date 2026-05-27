@@ -1,0 +1,30 @@
+{
+  "progress": [
+    {
+      "id": "p1",
+      "userId": "user1",
+      "questionId": "q1",
+      "answered": true,
+      "correct": true,
+      "timeTaken": 45,
+      "attemptedAt": "2024-02-15"
+    },
+    {
+      "id": "p2",
+      "userId": "user1",
+      "questionId": "q2",
+      "answered": true,
+      "correct": false,
+      "timeTaken": 120,
+      "attemptedAt": "2024-02-15"
+    },
+    {
+      "id": "p3",
+      "userId": "user1",
+      "challengeId": "c1",
+      "status": "completed",
+      "score": 100,
+      "submittedAt": "2024-02-14"
+    }
+  ]
+}

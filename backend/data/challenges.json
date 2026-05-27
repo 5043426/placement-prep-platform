@@ -1,0 +1,58 @@
+{
+  "challenges": [
+    {
+      "id": "c1",
+      "title": "Two Sum",
+      "difficulty": "easy",
+      "description": "Given an array of integers nums and an integer target, return the indices of the two numbers that add up to target.",
+      "companies": ["Google", "Amazon", "Facebook"],
+      "topicTags": ["Array", "Hash Table"],
+      "acceptanceRate": "47.3%"
+    },
+    {
+      "id": "c2",
+      "title": "Longest Substring Without Repeating Characters",
+      "difficulty": "medium",
+      "description": "Given a string s, find the length of the longest substring without repeating characters.",
+      "companies": ["Amazon", "Microsoft", "Apple"],
+      "topicTags": ["String", "Sliding Window"],
+      "acceptanceRate": "33.1%"
+    },
+    {
+      "id": "c3",
+      "title": "Median of Two Sorted Arrays",
+      "difficulty": "hard",
+      "description": "Given two sorted arrays nums1 and nums2 of size m and n respectively, return the median of the two sorted arrays.",
+      "companies": ["Google", "Facebook", "LinkedIn"],
+      "topicTags": ["Array", "Binary Search", "Divide and Conquer"],
+      "acceptanceRate": "28.5%"
+    },
+    {
+      "id": "c4",
+      "title": "Reverse String",
+      "difficulty": "easy",
+      "description": "Write a function that reverses a string. The input string is given as an array of characters s.",
+      "companies": ["Amazon", "Microsoft"],
+      "topicTags": ["String", "Two Pointers"],
+      "acceptanceRate": "87.6%"
+    },
+    {
+      "id": "c5",
+      "title": "Binary Tree Level Order Traversal",
+      "difficulty": "medium",
+      "description": "Given the root of a binary tree, return the level order traversal of its nodes' values.",
+      "companies": ["Google", "Apple", "Facebook"],
+      "topicTags": ["Tree", "BFS"],
+      "acceptanceRate": "61.2%"
+    },
+    {
+      "id": "c6",
+      "title": "Word Ladder",
+      "difficulty": "hard",
+      "description": "A transformation sequence from word beginWord to word endWord using a dictionary wordList is a sequence of words.",
+      "companies": ["Google", "Amazon", "LinkedIn"],
+      "topicTags": ["BFS", "Graph"],
+      "acceptanceRate": "36.4%"
+    }
+  ]
+}
